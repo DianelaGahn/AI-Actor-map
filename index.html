@@ -66,6 +66,12 @@
   }
   .card{background:var(--ink);padding:22px;min-height:150px;display:flex;flex-direction:column;}
   .org{font-size:16px;font-weight:600;margin:0 0 4px;}
+  .org a{
+    color:inherit;text-decoration:none;
+    border-bottom:1px solid rgba(185,138,62,.55);
+  }
+  .org a:hover{color:var(--gold);border-bottom-color:var(--gold);}
+  .org a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
   .country{
     font-family:'Courier New',monospace;font-size:10px;letter-spacing:.08em;
     text-transform:uppercase;color:var(--teal);margin-bottom:14px;
@@ -74,10 +80,19 @@
   .person{font-size:13.5px;line-height:1.4;color:#d6d9cb;}
   .person .name{font-weight:600;color:var(--paper);}
   .person .role{color:#9aa495;font-size:12.5px;display:block;}
-  .pending{font-size:12.5px;color:#6d766a;font-style:italic;}
+  .flag{
+    display:inline-block;margin-top:3px;
+    font-family:'Courier New',monospace;font-size:10px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--gold);
+  }
+  .pending{
+    font-family:'Courier New',monospace;font-size:11px;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--gold);
+    margin:0;
+  }
   .source{
     margin-top:14px;padding-top:10px;border-top:1px dotted var(--line);
-    font-family:'Courier New',monospace;font-size:10px;color:var(--muted);
+    font-family:'Courier New',monospace;font-size:10px;line-height:1.7;color:var(--muted);
   }
 
   @media (max-width:640px){
@@ -105,47 +120,57 @@
     <p class="question"
        data-es="Cómo pueden los gobiernos y la sociedad civil construir la capacidad, el conocimiento y la coordinación necesarios para retener agencia sobre el desarrollo y despliegue de IA, particularmente en países estructuralmente dependientes de infraestructura extranjera, y cómo esa capacidad ayuda a contener la concentración de poder, sea estatal, autoritaria o corporativa."
        data-en="How can governments and civil society build the capacity, knowledge and coordination needed to retain meaningful agency over AI development and deployment, particularly in countries structurally dependent on foreign AI infrastructure, and how can that capacity help contain the concentration of power, whether state, authoritarian or corporate."></p>
+
     <nav class="legend">
-      <a href="#latam" data-es="01 — América Latina, gobernanza situada" data-en="01 — Latin America, situated governance"></a>
-      <a href="#derechos" data-es="02 — Derechos digitales e incidencia" data-en="02 — Digital rights and advocacy"></a>
-      <a href="#safety" data-es="03 — Gobernanza y seguridad de IA" data-en="03 — AI governance and safety"></a>
+      <a href="#latam" data-es="01 · América Latina, gobernanza situada" data-en="01 · Latin America, situated governance"></a>
+      <a href="#derechos" data-es="02 · Derechos digitales e incidencia" data-en="02 · Digital rights and advocacy"></a>
+      <a href="#safety" data-es="03 · Gobernanza y seguridad de IA" data-en="03 · AI governance and safety"></a>
     </nav>
   </header>
 
   <section class="cluster" id="latam">
     <div class="cluster-head">
       <span class="cluster-num">01</span>
-      <h2 class="cluster-title" data-es="América Latina — gobernanza situada" data-en="Latin America — situated governance"></h2>
+      <h2 class="cluster-title" data-es="América Latina · gobernanza situada" data-en="Latin America · situated governance"></h2>
     </div>
     <div class="grid">
       <div class="card">
-        <p class="org" data-es="Índice Latinoamericano de Gobernanza de IA" data-en="Latin American AI Governance Index"></p>
+        <p class="org">
+          <a href="https://www.ucl.ac.uk/americas/events/2025/jun/ai-governance-and-regulation-latin-america" target="_blank" rel="noopener"
+             data-es="Latin American AI Governance Index" data-en="Latin American AI Governance Index"></a>
+        </p>
         <p class="country" data-es="Brasil · Chile · Reino Unido" data-en="Brazil · Chile · United Kingdom"></p>
         <div class="people">
-          <div class="person"><span class="name">Fabio Senne</span><span class="role" data-es="Cetic.br, Brasil" data-en="Cetic.br, Brazil"></span></div>
+          <div class="person"><span class="name">Fabio Senne</span><span class="role" data-es="Coordinador general de investigación, Cetic.br" data-en="General research coordinator, Cetic.br"></span></div>
           <div class="person"><span class="name">Rodrigo Durán</span><span class="role" data-es="Gerente, CENIA, Chile" data-en="Manager, CENIA, Chile"></span></div>
-          <div class="person"><span class="name">Marcelo Mendoza</span><span class="role" data-es="Universidad Católica de Chile" data-en="Universidad Católica de Chile"></span></div>
-          <div class="person"><span class="name">Nestor Castañeda</span><span class="role" data-es="UCL Institute of the Americas" data-en="UCL Institute of the Americas"></span></div>
+          <div class="person"><span class="name">Marcelo Mendoza</span><span class="role" data-es="Profesor asociado, Ciencia de la Computación, PUC Chile. Investigador de CENIA" data-en="Associate professor, Computer Science, PUC Chile. CENIA researcher"></span></div>
+          <div class="person"><span class="name">Néstor Castañeda</span><span class="role" data-es="Director, UCL Institute of the Americas. Lidera el proyecto" data-en="Head of Department, UCL Institute of the Americas. Project lead"></span></div>
         </div>
-        <p class="source" data-es="UCL Institute of the Americas, con RAI UK y CENIA" data-en="UCL Institute of the Americas, with RAI UK and CENIA"></p>
+        <p class="source"
+           data-es="Proyecto del UCL Institute of the Americas con RAI UK y CENIA, junio 2025. Distinto del ILIA, Índice Latinoamericano de Inteligencia Artificial, que elaboran CENIA y CEPAL."
+           data-en="UCL Institute of the Americas project with RAI UK and CENIA, June 2025. Distinct from ILIA, the Latin American AI Index produced by CENIA and ECLAC."></p>
       </div>
 
       <div class="card">
-        <p class="org">Derechos Digitales</p>
-        <p class="country" data-es="Chile — alcance regional, 7 países" data-en="Chile — regional reach, 7 countries"></p>
+        <p class="org">
+          <a href="https://www.derechosdigitales.org" target="_blank" rel="noopener">Derechos Digitales</a>
+        </p>
+        <p class="country" data-es="Chile · alcance regional latinoamericano" data-en="Chile · regional Latin American reach"></p>
         <div class="people">
           <div class="person"><span class="name">Jamila Venturini</span><span class="role" data-es="Codirectora ejecutiva" data-en="Co-executive director"></span></div>
           <div class="person"><span class="name">Juan Carlos Lara</span><span class="role" data-es="Codirector ejecutivo" data-en="Co-executive director"></span></div>
-          <div class="person"><span class="name">Pablo Viollier</span><span class="role" data-es="Formación en IA y derecho" data-en="AI and law training"></span></div>
         </div>
       </div>
 
       <div class="card">
-        <p class="org">InternetLab</p>
+        <p class="org">
+          <a href="https://internetlab.org.br/en/equipe/" target="_blank" rel="noopener">InternetLab</a>
+        </p>
         <p class="country" data-es="Brasil" data-en="Brazil"></p>
         <div class="people">
-          <div class="person"><span class="name">Sofia Kilmar</span><span class="role" data-es="Coordinadora de Inteligencia Artificial" data-en="Artificial Intelligence coordinator"></span></div>
-          <div class="person"><span class="name">Heloísa Massaro</span><span class="role" data-es="Directora de Investigación y Operaciones" data-en="Director of Research and Operations"></span></div>
+          <div class="person"><span class="name">Fernanda Campagnucci</span><span class="role" data-es="Directora ejecutiva" data-en="Executive director"></span></div>
+          <div class="person"><span class="name">Heloísa Massaro</span><span class="role" data-es="Directora de investigación y operaciones" data-en="Director of research and operations"></span></div>
+          <div class="person"><span class="name">Clarice Tavares</span><span class="role" data-es="Directora de investigación" data-en="Director of research"></span></div>
         </div>
       </div>
     </div>
@@ -158,56 +183,80 @@
     </div>
     <div class="grid">
       <div class="card">
-        <p class="org">Access Now</p>
-        <p class="country" data-es="Global — con trabajo regional en América Latina" data-en="Global — with regional work in Latin America"></p>
+        <p class="org">
+          <a href="https://www.accessnow.org" target="_blank" rel="noopener">Access Now</a>
+        </p>
+        <p class="country" data-es="Global · trabajo regional en América Latina" data-en="Global · regional work in Latin America"></p>
         <div class="people">
-          <div class="person"><span class="name">Gaspar Pisanu</span><span class="role" data-es="Reporte regional de regulación de IA en LAC" data-en="LAC regional report on AI regulation"></span></div>
-          <div class="person"><span class="name">Ángela Alarcón</span><span class="role" data-es="Reporte regional de regulación de IA en LAC" data-en="LAC regional report on AI regulation"></span></div>
-          <div class="person"><span class="name">Willmary Escoto</span><span class="role" data-es="Reporte regional de regulación de IA en LAC" data-en="LAC regional report on AI regulation"></span></div>
-          <div class="person"><span class="name">Daniel Leufer</span><span class="role" data-es="Reporte regional de regulación de IA en LAC" data-en="LAC regional report on AI regulation"></span></div>
+          <div class="person"><span class="name">Franco Giandana Gigena</span><span class="role" data-es="Autor del mapeo regulatorio de IA en América Latina" data-en="Author of the regulatory mapping on AI in Latin America"></span></div>
+          <div class="person"><span class="name">Gaspar Pisanu</span><span class="role" data-es="Latin America Policy Manager" data-en="Latin America Policy Manager"></span></div>
+          <div class="person"><span class="name">Daniel Leufer</span><span class="role" data-es="Senior Policy Analyst, tecnologías emergentes. Bruselas" data-en="Senior Policy Analyst, emerging technologies. Brussels"></span></div>
+          <div class="person"><span class="name">Ángela Alarcón</span><span class="flag" data-es="Vínculo actual por verificar" data-en="Current affiliation to verify"></span></div>
+          <div class="person"><span class="name">Willmary Escoto</span><span class="flag" data-es="Vínculo actual por verificar" data-en="Current affiliation to verify"></span></div>
+        </div>
+        <p class="source"
+           data-es="Mapeo regulatorio de la inteligencia artificial en América Latina, Access Now, 2024. Equipo de apoyo del reporte: Pisanu, Alarcón, Leufer, Escoto, Agneris Sampieri, Yamlek Mojica."
+           data-en="Regulatory Mapping on Artificial Intelligence in Latin America, Access Now, 2024. Report support team: Pisanu, Alarcón, Leufer, Escoto, Agneris Sampieri, Yamlek Mojica."></p>
+      </div>
+
+      <div class="card">
+        <p class="org">
+          <a href="https://algorithmwatch.org/en/" target="_blank" rel="noopener">AlgorithmWatch</a>
+        </p>
+        <p class="country" data-es="Alemania y Suiza · Berlín y Zúrich" data-en="Germany and Switzerland · Berlin and Zurich"></p>
+        <div class="people">
+          <div class="person"><span class="name">Matthias Spielkamp</span><span class="role" data-es="Fundador y director ejecutivo" data-en="Founder and executive director"></span></div>
         </div>
       </div>
 
       <div class="card">
-        <p class="org">AlgorithmWatch</p>
-        <p class="country" data-es="Alemania — miembro de EDRi" data-en="Germany — EDRi member"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://cdt.org" target="_blank" rel="noopener">Center for Democracy &amp; Technology</a>
+        </p>
+        <p class="country" data-es="Estados Unidos · Washington D.C. y Bruselas" data-en="United States · Washington D.C. and Brussels"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
       </div>
 
       <div class="card">
-        <p class="org" data-es="Center for Democracy &amp; Technology" data-en="Center for Democracy &amp; Technology"></p>
-        <p class="country" data-es="Estados Unidos" data-en="United States"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://www.eff.org" target="_blank" rel="noopener">Electronic Frontier Foundation</a>
+        </p>
+        <p class="country" data-es="Estados Unidos · San Francisco, trabajo internacional" data-en="United States · San Francisco, international work"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
       </div>
 
       <div class="card">
-        <p class="org">Electronic Frontier Foundation</p>
-        <p class="country" data-es="Estados Unidos — trabajo internacional" data-en="United States — international work"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
-      </div>
-
-      <div class="card">
-        <p class="org">Mozilla Foundation</p>
+        <p class="org">
+          <a href="https://foundation.mozilla.org" target="_blank" rel="noopener">Mozilla Foundation</a>
+        </p>
         <p class="country" data-es="Global" data-en="Global"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
       </div>
 
       <div class="card">
-        <p class="org">CIVICUS</p>
-        <p class="country" data-es="Global — red de sociedad civil" data-en="Global — civil society network"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://www.civicus.org" target="_blank" rel="noopener">CIVICUS</a>
+        </p>
+        <p class="country" data-es="Sudáfrica · sede en Johannesburgo, oficinas en Ginebra y Nueva York" data-en="South Africa · headquarters in Johannesburg, offices in Geneva and New York"></p>
+        <div class="people">
+          <div class="person"><span class="name">Mandeep Tiwana</span><span class="role" data-es="Secretario general" data-en="Secretary General"></span></div>
+        </div>
       </div>
 
       <div class="card">
-        <p class="org">Tactical Tech</p>
-        <p class="country" data-es="Alemania" data-en="Germany"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://tacticaltech.org" target="_blank" rel="noopener">Tactical Tech</a>
+        </p>
+        <p class="country" data-es="Alemania · Berlín" data-en="Germany · Berlin"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
       </div>
 
       <div class="card">
-        <p class="org">Open Knowledge Foundation</p>
-        <p class="country" data-es="Global" data-en="Global"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://okfn.org" target="_blank" rel="noopener">Open Knowledge Foundation</a>
+        </p>
+        <p class="country" data-es="Reino Unido · Londres, red global" data-en="United Kingdom · London, global network"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
       </div>
     </div>
   </section>
@@ -219,47 +268,72 @@
     </div>
     <div class="grid">
       <div class="card">
-        <p class="org">Global Centre on AI Governance</p>
-        <p class="country" data-es="Sudáfrica — foco en el Sur Global" data-en="South Africa — Global South focus"></p>
+        <p class="org">
+          <a href="https://www.globalcenter.ai" target="_blank" rel="noopener">Global Center on AI Governance</a>
+        </p>
+        <p class="country" data-es="Sudáfrica · Ciudad del Cabo, foco en el Sur Global" data-en="South Africa · Cape Town, Global South focus"></p>
         <div class="people">
-          <div class="person"><span class="name">Rachel Adams</span><span class="role" data-es="CEO fundadora. Autora de The New Empire of AI: The Future of Global Inequality" data-en="Founding CEO. Author of The New Empire of AI: The Future of Global Inequality"></span></div>
+          <div class="person"><span class="name">Rachel Adams</span><span class="role" data-es="CEO y fundadora. Autora de The New Empire of AI: The Future of Global Inequality, Polity, 2024" data-en="CEO and founder. Author of The New Empire of AI: The Future of Global Inequality, Polity, 2024"></span></div>
         </div>
       </div>
 
       <div class="card">
-        <p class="org">AI Now Institute</p>
-        <p class="country" data-es="Estados Unidos" data-en="United States"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://ainowinstitute.org" target="_blank" rel="noopener">AI Now Institute</a>
+        </p>
+        <p class="country" data-es="Estados Unidos · Nueva York" data-en="United States · New York"></p>
+        <div class="people">
+          <div class="person"><span class="name">Amba Kak</span><span class="role" data-es="Codirectora ejecutiva" data-en="Co-executive director"></span></div>
+          <div class="person"><span class="name">Sarah Myers West</span><span class="role" data-es="Codirectora ejecutiva" data-en="Co-executive director"></span></div>
+        </div>
       </div>
 
       <div class="card">
-        <p class="org">Ada Lovelace Institute</p>
+        <p class="org">
+          <a href="https://www.adalovelaceinstitute.org" target="_blank" rel="noopener">Ada Lovelace Institute</a>
+        </p>
+        <p class="country" data-es="Reino Unido · creado por la Nuffield Foundation, 2018" data-en="United Kingdom · established by the Nuffield Foundation, 2018"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
+      </div>
+
+      <div class="card">
+        <p class="org">
+          <a href="https://www.governance.ai" target="_blank" rel="noopener">Centre for the Governance of AI · GovAI</a>
+        </p>
+        <p class="country" data-es="Reino Unido · Londres, con oficina en Washington D.C." data-en="United Kingdom · London, with a Washington D.C. office"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
+      </div>
+
+      <div class="card">
+        <p class="org">
+          <a href="https://www.caidp.org" target="_blank" rel="noopener">Center for AI and Digital Policy</a>
+        </p>
+        <p class="country" data-es="Estados Unidos · Washington D.C." data-en="United States · Washington D.C."></p>
+        <div class="people">
+          <div class="person"><span class="name">Marc Rotenberg</span><span class="role" data-es="Fundador y presidente" data-en="Founder and president"></span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <p class="org">
+          <a href="https://www.apolloresearch.ai" target="_blank" rel="noopener">Apollo Research</a>
+        </p>
         <p class="country" data-es="Reino Unido" data-en="United Kingdom"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
+        <p class="source"
+           data-es="Foco: riesgos de engaño estratégico en modelos de frontera y evaluaciones previas al despliegue."
+           data-en="Focus: scheming risks in frontier models and pre-deployment evaluations."></p>
       </div>
 
       <div class="card">
-        <p class="org">GovAI — Centre for the Governance of AI</p>
-        <p class="country" data-es="Reino Unido / Estados Unidos" data-en="United Kingdom / United States"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
-      </div>
-
-      <div class="card">
-        <p class="org">Center for AI and Digital Policy</p>
-        <p class="country" data-es="Estados Unidos" data-en="United States"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
-      </div>
-
-      <div class="card">
-        <p class="org">Apollo Research</p>
-        <p class="country" data-es="Reino Unido" data-en="United Kingdom"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
-      </div>
-
-      <div class="card">
-        <p class="org">AI Governance Alliance</p>
-        <p class="country" data-es="Global" data-en="Global"></p>
-        <div class="people"><p class="pending" data-es="Contacto por confirmar" data-en="Contact to be confirmed"></p></div>
+        <p class="org">
+          <a href="https://initiatives.weforum.org/ai-global-alliance/home" target="_blank" rel="noopener">AI Governance Alliance</a>
+        </p>
+        <p class="country" data-es="Global · iniciativa del World Economic Forum" data-en="Global · World Economic Forum initiative"></p>
+        <div class="people"><p class="pending" data-es="Contacto por verificar" data-en="Contact to verify"></p></div>
+        <p class="source"
+           data-es="Denominación por verificar: el sitio del World Economic Forum usa actualmente AI Global Alliance."
+           data-en="Name to verify: the World Economic Forum site currently uses AI Global Alliance."></p>
       </div>
     </div>
   </section>
